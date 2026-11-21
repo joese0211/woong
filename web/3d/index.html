@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SVG를 3D로 — 웅3D</title>
-<meta name="description" content="SVG 그림이나 글자를 입체(3D)로 만들어 그림, 영상, 3D 파일로 받아요. 설치도 업로드도 없이 이 화면 안에서 바로 처리해요. 웅툴즈 바로쓰기의 웅3D.">
+<title>사진 · SVG를 3D로 — 웅3D</title>
+<meta name="description" content="사진(PNG · JPG · WEBP)이나 SVG 그림, 글자를 입체(3D)로 만들어 그림, 영상, 3D 프린터용 파일로 받아요. 설치도 업로드도 없이 이 화면 안에서 바로 처리해요. 웅툴즈 바로쓰기의 웅3D.">
 <link rel="canonical" href="https://joese0211.github.io/woong/web/3d/">
-<meta property="og:title" content="SVG를 3D로 — 웅3D">
-<meta property="og:description" content="SVG 그림이나 글자를 입체로 만들어 PNG, 영상, GLB, STL, OBJ로 받아요. 파일은 서버로 올라가지 않아요.">
+<meta property="og:title" content="사진 · SVG를 3D로 — 웅3D">
+<meta property="og:description" content="사진이나 SVG 그림, 글자를 입체로 만들어 PNG, 영상, GLB, STL, OBJ로 받아요. 사진은 모양만 입체로 하거나 빛에 비추는 판으로 만들 수 있어요. 파일은 서버로 올라가지 않아요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://joese0211.github.io/woong/web/3d/">
 <meta name="robots" content="index,follow">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"웅3D 바로쓰기","url":"https://joese0211.github.io/woong/web/3d/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"SVG 그림이나 글자를 3D로 만들어 PNG, 영상, GLB, STL, OBJ로 받기. 파일은 브라우저 안에서만 처리돼요.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"웅툴즈(NEEDMADE)","url":"https://woongtools.com"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"웅3D 바로쓰기","url":"https://joese0211.github.io/woong/web/3d/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"사진(PNG · JPG · WEBP)이나 SVG 그림, 글자를 3D로 만들어 PNG, 영상, GLB, STL, OBJ로 받기. 파일은 브라우저 안에서만 처리돼요.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"웅툴즈(NEEDMADE)","url":"https://woongtools.com"}}
 </script>
 <link rel="icon" type="image/png" href="../assets/icon-BD-uHzk9.png">
-  <script type="module" crossorigin src="../assets/d3-CkU7eTt5.js"></script>
+  <script type="module" crossorigin src="../assets/d3-DwhDkH2a.js"></script>
   <link rel="modulepreload" crossorigin href="../assets/ui-Czqjw8GB.js">
   <link rel="modulepreload" crossorigin href="../assets/preload-helper-DclECHGd.js">
-  <link rel="stylesheet" crossorigin href="../assets/d3-DqbCLDKr.css">
+  <link rel="stylesheet" crossorigin href="../assets/d3-D-gTQdKa.css">
   <link rel="stylesheet" crossorigin href="../assets/style--OB0oH9G.css">
 </head>
 <body>
@@ -30,15 +30,32 @@
 </header>
 <main>
   <h1><img class="ico" src="../assets/3d-gIA4G-uK.webp" alt="" width="55" height="55">웅3D</h1>
-  <p class="lead">SVG 그림이나 글자를 입체로 만들어요. 파일은 서버로 올라가지 않아요.</p>
+  <p class="lead">사진이나 SVG 그림, 글자를 입체로 만들어요. 파일은 서버로 올라가지 않아요.</p>
 
   <section id="start" class="start">
     <div id="drop" class="drop">
-      <strong>SVG 파일을 여기에 놓으세요</strong>
-      <span>또는 눌러서 고르기</span>
-      <input id="file" type="file" accept=".svg,image/svg+xml" hidden>
+      <strong>사진이나 SVG를 여기에 놓으세요</strong>
+      <span>PNG · JPG · WEBP · SVG — 눌러서 고르거나 붙여 넣기(Ctrl+V)도 돼요</span>
+      <input id="file" type="file" accept=".svg,image/svg+xml,.png,.jpg,.jpeg,.webp,image/png,image/jpeg,image/webp" hidden>
     </div>
     <button class="btn textbtn" id="b-text" type="button">글자로 만들기</button>
+  </section>
+  <section id="choose" class="choose hide">
+    <p class="q">어떻게 3D로 만들까요?</p>
+    <div class="pick">
+      <button class="btn big" id="c-shape" type="button">
+        <span class="th" id="th-shape" aria-hidden="true"></span>
+        <strong>모양만 입체로</strong>
+        <span class="d">로고 · 아이콘 · 도장 · 물건</span>
+      </button>
+      <button class="btn big" id="c-plate" type="button">
+        <span class="th" id="th-plate" aria-hidden="true"></span>
+        <strong>사진 판으로</strong>
+        <span class="d">사람 · 풍경 사진, 3D 프린터 · 빛에 비추는 판</span>
+      </button>
+    </div>
+    <p class="pcnote hide" id="c-rec"></p>
+    <button class="btn" id="c-back" type="button">다른 파일 고르기</button>
   </section>
   <div id="loadbox" class="hide">
     <p class="pcnote" id="loadtxt"></p>
@@ -59,9 +76,33 @@
         <div class="pbody" id="pbody">
           <div class="sec" id="sec-src">
             <label class="f hide" id="row-txt">글자<input type="text" id="txt" maxlength="30" value="웅툴즈" autocomplete="off"></label>
-            <div class="row-inline hide" id="row-svg"><span class="nm" id="svgname"></span><button class="btn" id="b-other" type="button">다른 SVG</button></div>
+            <div class="row-inline hide" id="row-svg"><span class="nm" id="svgname"></span><button class="btn" id="b-other" type="button">다른 파일</button></div>
           </div>
-          <div class="sec">
+          <div class="sec hide" id="sec-photo">
+            <div class="f">만드는 방식</div>
+            <div class="seg" id="seg-way">
+              <button class="btn on" type="button" data-v="shape">모양만 입체로</button><button class="btn" type="button" data-v="plate">사진 판으로</button>
+            </div>
+            <div id="photo-shape" class="hide">
+              <label class="f">경계 조정 (가늘게 ↔ 굵게)<input type="range" id="r-edge" min="-1" max="1" step="0.05" value="0"></label>
+              <div class="row-inline">
+                <button class="btn" id="b-flip" type="button">안팎 뒤집기</button>
+                <button class="btn" id="b-ai" type="button">배경 AI로 지우기</button>
+              </div>
+              <div id="ai-box" class="hide"><p class="pcnote" id="ai-t"></p><div class="progress"><i id="ai-bar"></i></div></div>
+              <div class="pcnote hide" id="hint-plate">색이 많은 사진이라 조각조각 나왔어요. 사진은 「사진 판으로」가 더 잘 나와요. <button class="btn sm" id="b-toplate" type="button">사진 판으로 바꾸기</button></div>
+            </div>
+            <div id="photo-plate" class="hide">
+              <div class="seg" id="seg-pm">
+                <button class="btn on" type="button" data-v="lith">빛에 비추는 판</button><button class="btn" type="button" data-v="relief">부조</button>
+              </div>
+              <p class="pcnote" id="pm-note"></p>
+              <label class="f"><span class="lbl">가로 크기 <b id="v-w">100mm</b></span><input type="range" id="r-w" min="30" max="300" step="5" value="100"></label>
+              <label class="f"><span class="lbl">가장 얇은 곳 <b id="v-tmin">0.8mm</b></span><input type="range" id="r-tmin" min="0.4" max="2" step="0.1" value="0.8"></label>
+              <label class="f"><span class="lbl">가장 두꺼운 곳 <b id="v-tmax">3.0mm</b></span><input type="range" id="r-tmax" min="1" max="10" step="0.1" value="3"></label>
+            </div>
+          </div>
+          <div class="sec" id="sec-thick">
             <label class="f">두께<input type="range" id="r-thick" min="0.02" max="1" step="0.01" value="0.25"></label>
             <label class="f">모서리 둥글기<input type="range" id="r-bevel" min="0" max="1" step="0.01" value="0.3"></label>
           </div>
@@ -72,7 +113,7 @@
             </div>
             <div class="row-inline">
               <input type="color" id="c-color" value="#c8291f" aria-label="색">
-              <label class="chk"><input type="checkbox" id="k-unify"> 한 가지 색으로 통일</label>
+              <label class="chk" id="l-unify"><input type="checkbox" id="k-unify"> 한 가지 색으로 통일</label>
             </div>
           </div>
           <div class="sec">
