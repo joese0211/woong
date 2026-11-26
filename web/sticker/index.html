@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>사진으로 이모지 스티커 만들기 — 웅스티커</title>
+<meta name="description" content="사진을 올리면 배경을 지우고 흰 테두리를 두른 정사각형 PNG로 만들어요. 카카오 360 · 디스코드/슬랙 128 · 텔레그램 512 크기. 사진은 올리지 않고 내 브라우저 안에서 처리해요.">
+<link rel="canonical" href="https://woongtools.com/web/sticker/">
+<meta property="og:title" content="사진으로 이모지 스티커 만들기 — 웅스티커">
+<meta property="og:description" content="사진 배경을 지우고 흰 테두리 스티커 PNG로. 사진은 서버로 올라가지 않아요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://woongtools.com/web/sticker/">
+<meta name="robots" content="index,follow">
+<!--guide-head:start-->
+<script>if(/\.github\.io$/.test(location.hostname))location.replace('https://woongtools.com/web/'+location.pathname.replace(/^\/woong\/web\/?/,'')+location.search+location.hash)</script>
+<meta property="og:image" content="https://woongtools.com/assets/img/web/upload/share-image-1-bc12bc2e25cdd125fe85b97c26b2b61a.png">
+<meta property="og:site_name" content="웅툴즈">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","@id":"https://woongtools.com/web/sticker/#faq","mainEntity":[{"@type":"Question","name":"어떤 사진이 잘 되나요?","acceptedAnswer":{"@type":"Answer","text":"물건 · 사람 · 동물 하나가 크게 나오고 뒤 배경이 단순한 사진이 잘 돼요."}},{"@type":"Question","name":"받는 크기와 용량은 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"카카오 360×360(150KB 이하), 디스코드 · 슬랙 128×128(128KB 이하), 텔레그램 512×512(512KB 이하) PNG예요. 용량이 넘으면 색 수를 줄여 맞추고 화면에 알려 줘요."}},{"@type":"Question","name":"AI가 그림을 새로 그려 주나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 사진에서 배경만 지우고 정해진 규칙으로 흰 테두리를 둘러요. 사진 속 모습은 그대로예요."}},{"@type":"Question","name":"처음 쓸 때 왜 오래 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"처음 한 번 배경 지우기 AI 파일을 받아 브라우저에 보관하기 때문이에요. 웅누끼를 써 봤다면 다시 받지 않아요."}},{"@type":"Question","name":"정말 무료인가요? 가입해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"무료이고 가입 · 로그인 없이 바로 씁니다."}},{"@type":"Question","name":"파일이 서버로 올라가나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 파일은 내 브라우저 안에서만 처리되고 웅툴즈 서버로 보내지 않아요."}}]},{"@type":"HowTo","@id":"https://woongtools.com/web/sticker/#howto","name":"사진으로 이모지 스티커 만들기 쓰는 법","step":[{"@type":"HowToStep","position":1,"text":"사진(JPG · PNG · WebP)을 화면에 끌어 놓습니다. 여러 장도 한꺼번에 돼요."},{"@type":"HowToStep","position":2,"text":"배경이 지워지고 흰 테두리를 두른 정사각형 스티커가 나오면, 크기(카카오 360 · 디스코드/슬랙 128 · 텔레그램 512)와 테두리(없음 · 보통 · 두껍게)를 고릅니다."},{"@type":"HowToStep","position":3,"text":"[받기]로 투명 배경 PNG를 받습니다."}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"웅툴즈","item":"https://woongtools.com/"},{"@type":"ListItem","position":2,"name":"웅툴즈 바로쓰기","item":"https://woongtools.com/web/"},{"@type":"ListItem","position":3,"name":"웅스티커","item":"https://woongtools.com/web/sticker/"}]}]}</script>
+<style>.guide{max-width:880px;margin:48px auto 0;padding:0 16px;font-size:16px;line-height:1.7}.guide h2{margin:32px 0 12px;font-size:26px;line-height:1.3}.guide ol{margin:0;padding-left:1.4em}.guide li{margin:4px 0}.guide details{border-top:1px solid #7f7f7f4d;padding:12px 0}.guide details:last-child{border-bottom:1px solid #7f7f7f4d}.guide summary{cursor:pointer;font-weight:700}.guide details p{margin:8px 0 0}body.editing .guide{display:none}</style>
+<!--guide-head:end-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"웅스티커 바로쓰기","url":"https://woongtools.com/web/sticker/","applicationCategory":"MultimediaApplication","operatingSystem":"Any","description":"사진 배경을 지우고 흰 테두리를 두른 이모지 크기 PNG로 만들어요. 사진은 브라우저 안에서만 처리돼요.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"웅툴즈(NEEDMADE)","url":"https://woongtools.com"}}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23C8291F%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-size=%2740%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23fff%27 font-family=%27sans-serif%27%3E%EC%9B%85%3C/text%3E%3C/svg%3E">
+<style>.opts{flex-wrap:wrap;gap:8px 34px;margin:13px 0;display:flex}.opts .g{flex-wrap:wrap;align-items:center;gap:8px;display:flex}.opts .g>span{font-size:var(--fs-4);color:var(--sub);font-weight:700}.res{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:13px;margin-top:13px;display:grid}.res .it{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);flex-direction:column;gap:8px;min-width:0;padding:13px;display:flex}.res .pv{background:repeating-conic-gradient(#cfcfc2 0 25%, #dfdfd4 0 50%) 0 0 / 16px 16px;border-radius:8px;justify-content:center;align-items:center;min-height:160px;display:flex;overflow:hidden}.res .pv img{max-width:100%;height:auto;display:block}.res .nm{font-size:var(--fs-4);color:var(--sub);text-overflow:ellipsis;white-space:nowrap;overflow:hidden}.res .stat{font-size:var(--fs-4);color:var(--sub)}.res .acts{flex-direction:column;display:flex}</style>
+  <script type="module" crossorigin src="../assets/sticker-DDkF2P0L.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/ui-Czqjw8GB.js">
+  <link rel="modulepreload" crossorigin href="../assets/rolldown-runtime-XKyaHtl9.js">
+  <link rel="modulepreload" crossorigin href="../assets/preload-helper-DclECHGd.js">
+  <link rel="modulepreload" crossorigin href="../assets/zip.js-CQmb2Meo.js">
+  <link rel="modulepreload" crossorigin href="../assets/zipw-B2ookA91.js">
+  <link rel="stylesheet" crossorigin href="../assets/style-C_P7leV6.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="https://woongtools.com/" aria-label="NEEDMADE 처음으로">NEED<b>MADE</b></a>
+    <nav class="nav" aria-label="주 메뉴">
+      <a href="https://woongtools.com/#tools">웅툴즈</a>
+      <a href="../" aria-current="page">바로쓰기</a>
+      <a href="https://woongtools.com/woong/portfolio.html">프로젝트</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <ol class="crumb" aria-label="현재 위치"><li><a href="https://woongtools.com/#tools">웅툴즈</a></li><li><a href="../">바로쓰기</a></li><li aria-current="page">웅스티커</li></ol>
+  <h1><img class="ico" src="../assets/sticker-NkKvBn2b.webp" alt="" width="55" height="55">웅스티커</h1>
+  <p class="lead">사진을 놓으면 배경을 지우고 흰 테두리를 두른 스티커로 만들어요. 사진은 서버로 올라가지 않아요.</p>
+
+  <div id="drop" class="drop">
+    <strong>사진을 여기에 놓으세요</strong>
+    <span>또는 눌러서 고르기 · 하나가 크게 나오고 뒤가 단순한 사진이 잘 돼요</span>
+    <input id="file" type="file" accept="image/*" multiple hidden>
+  </div>
+  <div id="msg" class="msg" role="status"></div>
+
+  <div id="model" class="msg hide">
+    <div id="model-t"></div>
+    <div class="progress"><i id="model-bar"></i></div>
+  </div>
+
+  <section id="out" class="hide">
+    <div class="opts">
+      <div class="g" id="g-size" role="group" aria-label="크기">
+        <span>크기</span>
+        <button class="btn sm on" data-v="360" aria-pressed="true">카카오 360</button>
+        <button class="btn sm" data-v="128" aria-pressed="false">디스코드 · 슬랙 128</button>
+        <button class="btn sm" data-v="512" aria-pressed="false">텔레그램 512</button>
+      </div>
+      <div class="g" id="g-line" role="group" aria-label="흰 테두리">
+        <span>흰 테두리</span>
+        <button class="btn sm" data-v="none" aria-pressed="false">없음</button>
+        <button class="btn sm on" data-v="normal" aria-pressed="true">보통</button>
+        <button class="btn sm" data-v="thick" aria-pressed="false">두껍게</button>
+      </div>
+    </div>
+    <div id="res" class="res"></div>
+    <div class="bar"><button class="btn hide" id="b-zip">모두 한 번에 받기(ZIP)</button></div>
+  </section>
+  <p class="pcnote" id="slow"></p>
+<!--guide:start-->
+<section class="guide" aria-labelledby="guide-how">
+  <h2 id="guide-how">쓰는 법</h2>
+  <ol><li>사진(JPG · PNG · WebP)을 화면에 끌어 놓습니다. 여러 장도 한꺼번에 돼요.</li><li>배경이 지워지고 흰 테두리를 두른 정사각형 스티커가 나오면, 크기(카카오 360 · 디스코드/슬랙 128 · 텔레그램 512)와 테두리(없음 · 보통 · 두껍게)를 고릅니다.</li><li>[받기]로 투명 배경 PNG를 받습니다.</li></ol>
+  <h2>자주 묻는 질문</h2>
+  <details><summary>어떤 사진이 잘 되나요?</summary><p>물건 · 사람 · 동물 하나가 크게 나오고 뒤 배경이 단순한 사진이 잘 돼요.</p></details>
+  <details><summary>받는 크기와 용량은 어떻게 되나요?</summary><p>카카오 360×360(150KB 이하), 디스코드 · 슬랙 128×128(128KB 이하), 텔레그램 512×512(512KB 이하) PNG예요. 용량이 넘으면 색 수를 줄여 맞추고 화면에 알려 줘요.</p></details>
+  <details><summary>AI가 그림을 새로 그려 주나요?</summary><p>아니요. 사진에서 배경만 지우고 정해진 규칙으로 흰 테두리를 둘러요. 사진 속 모습은 그대로예요.</p></details>
+  <details><summary>처음 쓸 때 왜 오래 걸리나요?</summary><p>처음 한 번 배경 지우기 AI 파일을 받아 브라우저에 보관하기 때문이에요. 웅누끼를 써 봤다면 다시 받지 않아요.</p></details>
+  <details><summary>정말 무료인가요? 가입해야 하나요?</summary><p>무료이고 가입 · 로그인 없이 바로 씁니다.</p></details>
+  <details><summary>파일이 서버로 올라가나요?</summary><p>아니요. 파일은 내 브라우저 안에서만 처리되고 웅툴즈 서버로 보내지 않아요.</p></details>
+</section>
+<!--guide:end-->
+<!--more:start-->
+<section class="more" aria-labelledby="more-t">
+  <h2 id="more-t">다른 바로쓰기 도구</h2>
+  <ul>
+    <li><a href="../pdf/"><img src="../assets/pdf-D3fPzVLH.webp" alt="" width="40" height="40" loading="lazy"><b>웅PDF</b><span>합치기 · 나누기 · 돌리기 · 페이지 지우기 · 그림으로 · 마크다운으로 · 암호</span></a></li>
+    <li><a href="../zip/"><img src="../assets/zip-oIXSUVWg.webp" alt="" width="40" height="40" loading="lazy"><b>웅집</b><span>ZIP · 7Z · RAR 풀기, ZIP · 7Z 만들기(암호 가능)</span></a></li>
+    <li><a href="../nukki/"><img src="../assets/nukki-DXpkv0cP.webp" alt="" width="40" height="40" loading="lazy"><b>웅누끼</b><span>사진 배경을 AI로 지우고 투명 PNG로 받기</span></a></li>
+    <li><a href="../capture/"><img src="../assets/capture-CKi9Hq84.webp" alt="" width="40" height="40" loading="lazy"><b>웅캡처 꾸미기</b><span>캡처한 그림에 펜 · 화살표 · 글자 · 모자이크</span></a></li>
+    <li><a href="../3d/"><img src="../assets/3d-gIA4G-uK.webp" alt="" width="40" height="40" loading="lazy"><b>웅3D</b><span>사진 · SVG · 글자를 입체로 만들어 그림 · 영상 · 3D 파일로 받기</span></a></li>
+    <li><a href="../hwp/"><img src="../assets/hwp-CJGVWjME.webp" alt="" width="40" height="40" loading="lazy"><b>웅HWP</b><span>한글(HWP · HWPX) 파일을 열어 고치고, 워드(DOCX) · PDF로 저장</span></a></li>
+  </ul>
+</section>
+<!--more:end-->
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand"><a class="logo" href="https://woongtools.com/" aria-label="NEEDMADE 처음으로">NEED<b>MADE</b></a><span>필요해서 <b>만들었습니다</b>.</span></div>
+      <nav class="foot-links" aria-label="안내">
+        <a href="https://woongtools.com/tools/">바로 쓰는 도구</a>
+        <a href="https://woongtools.com/member/mall_agreement.html">이용약관</a>
+        <a href="https://woongtools.com/member/privacy.html"><strong>개인정보처리방침</strong></a>
+        <a href="https://woongtools.com/board/free/list.html?board_no=1">공지사항</a>
+        <a href="https://woongtools.com/board/free/write.html?board_no=1002">문의</a>
+        <a href="../licenses.html">사용한 부품</a>
+      </nav>
+    </div>
+    <p class="foot-copy">© NEEDMADE.</p>
+  </div>
+</footer>
+</body>
+</html>
