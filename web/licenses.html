@@ -31,7 +31,7 @@
     <tr><th>부품</th><th>쓰임</th><th>라이선스</th><th>저작권</th></tr>
     <tr><td><a href="https://pdf-lib.js.org" rel="noopener">pdf-lib</a> 1.17.1</td><td>PDF 합치기 · 나누기 · 돌리기</td><td>MIT</td><td>Copyright (c) 2019 Andrew Dillon</td></tr>
     <tr><td><a href="https://github.com/mozilla/pdf.js" rel="noopener">PDF.js (pdfjs-dist)</a> 6.5</td><td>PDF 미리보기 · 그림으로 바꾸기</td><td>Apache-2.0</td><td>Mozilla and individual contributors</td></tr>
-    <tr><td>PDF.js 안에 함께 든 글꼴 · 부품</td><td>PDF 안의 기본 글꼴 · JPEG2000 · JBIG2 · 색 변환</td><td>Liberation 글꼴(Liberation Font License) · Foxit 글꼴(BSD-3-Clause, PDFium Authors) · OpenJPEG(BSD-2-Clause) · JBIG2 · qcms · Adobe CMap · ICC 프로필(CC0)</td><td>Red Hat · PDFium Authors · Université de Louvain 외 · Mozilla · Adobe Systems</td></tr>
+    <tr><td>PDF.js 안에 함께 든 글꼴 · 부품</td><td>PDF 안의 기본 글꼴 · JPEG2000 · JBIG2 · 색 변환 · PDF 속 계산식</td><td>Liberation 글꼴(Liberation Font License) · Foxit 글꼴(BSD-3-Clause, PDFium Authors) · OpenJPEG(BSD-2-Clause) · JBIG2 · qcms · QuickJS(MIT) · Adobe CMap · ICC 프로필(CC0)</td><td>Red Hat · PDFium Authors · Université de Louvain 외 · Mozilla · Fabrice Bellard · Charlie Gordon · Adobe Systems</td></tr>
     <tr><td><a href="https://github.com/jsscheller/qpdf-wasm" rel="noopener">qpdf-wasm</a> 0.0.2 (<a href="https://github.com/qpdf/qpdf" rel="noopener">QPDF</a>)</td><td>PDF 암호 걸기 · 풀기</td><td>Apache-2.0</td><td>QPDF 개발자들 · qpdf-wasm 개발자</td></tr>
     <tr><td><a href="https://github.com/gildas-lormeau/zip.js" rel="noopener">zip.js</a> 2.25</td><td>ZIP 만들기 · 풀기(암호 포함)</td><td>BSD-3-Clause</td><td>Copyright (c) 2023, Gildas Lormeau</td></tr>
     <tr><td><a href="https://github.com/use-strict/7z-wasm" rel="noopener">7z-wasm</a> 1.2 (<a href="https://www.7-zip.org" rel="noopener">7-Zip</a> 24.09)</td><td>7Z · RAR · TAR 등 풀기, 7Z 만들기</td><td>GNU LGPL 2.1 + unRAR 제한</td><td>Copyright (C) 1999-2024 Igor Pavlov · unRAR 부분 Alexander Roshal</td></tr>
@@ -41,9 +41,9 @@
     <tr><td><a href="https://opentype.js.org" rel="noopener">opentype.js</a> 2.0</td><td>3D 글자 모양 읽기</td><td>MIT</td><td>Copyright (c) 2020 Frederik De Bleser</td></tr>
     <tr><td><a href="https://github.com/orioncactus/pretendard" rel="noopener">Pretendard</a> 1.3.9</td><td>3D 글자 글꼴</td><td>SIL Open Font License 1.1</td><td>Copyright (c) 2021, Kil Hyung-jin</td></tr>
     <tr><td><a href="https://github.com/Vanilagy/mp4-muxer" rel="noopener">mp4-muxer</a> 5.2</td><td>3D 영상(MP4) 저장</td><td>MIT</td><td>Copyright (c) 2023 Vanilagy</td></tr>
-    <tr><td><a href="https://github.com/edwardkim/rhwp" rel="noopener">rhwp</a> (rhwp-studio · @rhwp/editor) 0.8.7</td><td>한글(HWP · HWPX) 열기 · 고치기 · 한글 · HWPX 저장 (웅HWP)</td><td>MIT</td><td>Copyright (c) 2025-2026 Edward Kim</td></tr>
-    <tr><td><a href="https://github.com/dolanmiu/docx" rel="noopener">docx</a> 9.15</td><td>워드(DOCX) 파일 만들기 (웅HWP)</td><td>MIT</td><td>Copyright (c) 2016 Dolan</td></tr>
-    <tr><td><a href="https://github.com/google/skia" rel="noopener">CanvasKit (canvaskit-wasm)</a> 0.42</td><td>한글 문서 화면 그리기(보조, 웅HWP)</td><td>BSD-3-Clause</td><td>Copyright (c) 2011 Google Inc.</td></tr>
+    <tr><td><a href="https://github.com/edwardkim/rhwp" rel="noopener">rhwp</a> (rhwp-studio · @rhwp/editor) 0.8.7</td><td>한글(HWP · HWPX) 열기 · 고치기 · 한글 · HWPX 저장 (웅글)</td><td>MIT</td><td>Copyright (c) 2025-2026 Edward Kim</td></tr>
+    <tr><td><a href="https://github.com/dolanmiu/docx" rel="noopener">docx</a> 9.15</td><td>워드(DOCX) 파일 만들기 (웅글)</td><td>MIT</td><td>Copyright (c) 2016 Dolan</td></tr>
+    <tr><td><a href="https://github.com/google/skia" rel="noopener">CanvasKit (canvaskit-wasm)</a> 0.42</td><td>한글 문서 화면 그리기(보조, 웅글)</td><td>BSD-3-Clause</td><td>Copyright (c) 2011 Google Inc.</td></tr>
   </table>
   </div>
 
@@ -53,14 +53,14 @@
     <li>RAR 풀기 코드는 unRAR 소스를 바탕으로 해요. 이 코드는 RAR(WinRAR) 호환 압축 프로그램을 만드는 데 쓸 수 없어요. 웅집은 RAR을 풀기만 하고 만들지 않아요.</li>
   </ul>
   <p>원문: <a href="licenses/7-Zip-LICENSE.txt">7-Zip</a> · <a href="licenses/unRAR-LICENSE.txt">unRAR</a> · <a href="licenses/Pretendard-OFL.txt">Pretendard(OFL)</a> · <a href="licenses/pdfjs-Apache-2.0.txt">PDF.js</a> · <a href="licenses/qpdf-wasm-Apache-2.0.txt">qpdf-wasm</a> · <a href="licenses/rhwp-MIT.txt">rhwp</a> · <a href="licenses/docx-MIT.txt">docx</a> · <a href="licenses/canvaskit-BSD-3-Clause.txt">CanvasKit</a></p>
-  <p>웅HWP의 한글 편집 화면은 rhwp(MIT) 오픈소스를 이 사이트 안에 그대로 실은 것이에요. '한글' · 'HWP'는 한글과컴퓨터의 상표이며, 웅HWP는 한컴과 관계없는 별개 도구예요. 본 제품은 한글과컴퓨터의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.</p>
+  <p>웅글의 한글 편집 화면은 rhwp(MIT) 오픈소스를 이 사이트 안에 그대로 실은 것이에요. '한글' · 'HWP'는 한글과컴퓨터의 상표이며, 웅글은 한컴과 관계없는 별개 도구예요. 본 제품은 한글과컴퓨터의 한글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.</p>
 
   <h2>누끼 AI 모델</h2>
   <p>ISNet general use 모델(Apache-2.0)을 가중치만 절반 크기(fp16)로 저장한 판이에요. 계산 결과는 원본과 같아요. 처음 한 번 받으면 이 브라우저에 저장해 두고 다시 받지 않아요.</p>
 
   <h2>라이선스 원문(전체)</h2>
   <p>표에 적은 부품의 라이선스 원문이에요: <a href="licenses/pdf-lib-MIT.txt">pdf-lib</a> · <a href="licenses/pdfjs-Apache-2.0.txt">PDF.js</a> · <a href="licenses/qpdf-wasm-Apache-2.0.txt">qpdf-wasm</a> · <a href="licenses/zipjs-BSD-3-Clause.txt">zip.js</a> · <a href="licenses/7-Zip-LICENSE.txt">7-Zip</a> · <a href="licenses/unRAR-LICENSE.txt">unRAR</a> · <a href="licenses/onnxruntime-web-MIT.txt">ONNX Runtime Web</a> · <a href="licenses/ISNet-Apache-2.0.txt">ISNet 모델</a> · <a href="licenses/three-MIT.txt">three.js</a> · <a href="licenses/opentypejs-MIT.txt">opentype.js</a> · <a href="licenses/Pretendard-OFL.txt">Pretendard</a> · <a href="licenses/mp4-muxer-MIT.txt">mp4-muxer</a></p>
-  <p>PDF.js 가 함께 담는 글꼴 · 부품의 원문은 그 폴더 안에 그대로 있어요: <a href="pdfjs/standard_fonts/LICENSE_LIBERATION">Liberation 글꼴</a> · <a href="pdfjs/standard_fonts/LICENSE_FOXIT">Foxit 글꼴</a> · <a href="pdfjs/wasm/LICENSE_OPENJPEG">OpenJPEG</a> · <a href="pdfjs/wasm/LICENSE_JBIG2">JBIG2</a> · <a href="pdfjs/wasm/LICENSE_PDFJS_QCMS">qcms</a> · <a href="pdfjs/cmaps/LICENSE">Adobe CMap</a> · <a href="pdfjs/iccs/LICENSE">ICC 프로필</a></p>
+  <p>PDF.js 가 함께 담는 글꼴 · 부품의 원문은 그 폴더 안에 그대로 있어요: <a href="pdfjs/standard_fonts/LICENSE_LIBERATION">Liberation 글꼴</a> · <a href="pdfjs/standard_fonts/LICENSE_FOXIT">Foxit 글꼴</a> · <a href="pdfjs/wasm/LICENSE_OPENJPEG">OpenJPEG</a> · <a href="pdfjs/wasm/LICENSE_JBIG2">JBIG2</a> · <a href="pdfjs/wasm/LICENSE_PDFJS_QCMS">qcms</a> · <a href="pdfjs/wasm/LICENSE_QUICKJS">QuickJS</a> · <a href="pdfjs/cmaps/LICENSE">Adobe CMap</a> · <a href="pdfjs/iccs/LICENSE">ICC 프로필</a></p>
 </main>
 <footer class="foot">
   <div class="foot-in">
